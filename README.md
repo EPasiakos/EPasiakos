@@ -1,17 +1,12 @@
 
 <div align="center">
 
-# Hi there, I'm Evangelos Pasiakos 👋
-
-### Data Analyst | Data Engineering | Application Development
-
-*Transforming complex data into meaningful insights and building intelligent, data-driven solutions.*
-
-![Profile Views](https://komarev.com/ghpvc/?username=EPasiakos&color=0891b2&style=flat-square&label=PROFILE+VIEWS)
+<img src="./Evangelos Pasiakos Technology Profile Banner.png" alt="Evangelos Pasiakos - Data Analyst, Data Engineering and Application Development" width="100%"/>
 
 </div>
 
 ---
+
 
 ## 👨‍💻 About Me
 
