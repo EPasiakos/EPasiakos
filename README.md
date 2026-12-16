@@ -1,29 +1,167 @@
 
-<h1 align="center">Hi 👋, I'm Evangelos Pasiakos</h1>
-<h3 align="center">A passionate software developer focused on mobile apps and Flutter.</h3>
-<img align="right" alt="Coding" width="400" src="https://media4.giphy.com/media/RbDKaczqWovIugyJmW/giphy.gif?cid=ecf05e47g32r6rckk9prmmpwm5pxlouv4x1xcglr39w6nfb4&rid=giphy.gif&ct=g">
+<div align="center">
 
-- 🔭 I’m currently working on [Radio-Net](https://github.com/EPasiakos/Radio_Net)
+# Hi there, I'm Evangelos Pasiakos 👋
 
-- 🌱 I’m currently learning **Rust**
+### Data Analyst | Data Engineering | Application Development
 
-- 💬 Ask me about **Flutter, Dart, Python**
+*Transforming complex data into meaningful insights and building intelligent, data-driven solutions.*
 
-- 📫 How to reach me **evangelospasiakos@gmail.com**
+![Profile Views](https://komarev.com/ghpvc/?username=EPasiakos&color=0891b2&style=flat-square&label=PROFILE+VIEWS)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/evanspasiakos" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="evanspasiakos" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/evangelos-pasiakos" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="evangelos-pasiakos" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/11740668" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="11740668" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/evansp" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="evansp" height="30" width="40" /></a>
-</p>
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs?username=epasiakos&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="epasiakos" /></p>
+## 👨‍💻 About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=epasiakos&show_icons=true&locale=en&theme=tokyonight" alt="epasiakos" /></p>
+I am a UK-based Data Analyst with a passion for data engineering, 
+business intelligence, automation and software development.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=epasiakos&&theme=tokyonight" alt="epasiakos" /></p>
+My work focuses on transforming complex datasets into actionable 
+insights, developing analytical solutions and building applications 
+that solve real-world problems.
+
+I enjoy working across the entire data lifecycle — from data 
+extraction, transformation and validation to visualisation, 
+reporting and application development.
+
+- 📊 Data analytics and business intelligence
+- ⚙️ Data engineering and ETL pipelines
+- ☁️ Cloud-based data platforms
+- 🤖 Process automation
+- 🌍 Geospatial analysis and interactive mapping
+- 💻 Desktop, mobile and web application development
+- 🧠 Exploring artificial intelligence and LLM integration
+
+---
+
+## 🛠️ Languages & Technologies
+
+### Programming & Data Analysis
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Cloud & Data Engineering
+
+![AWS](https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Redshift](https://img.shields.io/badge/Amazon_Redshift-8C4FFF?style=for-the-badge)
+![Athena](https://img.shields.io/badge/Amazon_Athena-8C4FFF?style=for-the-badge)
+![S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![Glue](https://img.shields.io/badge/AWS_Glue-8C4FFF?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### Business Intelligence & Automation
+
+![Qlik Sense](https://img.shields.io/badge/Qlik_Sense-009848?style=for-the-badge&logo=qlik&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
+![Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)
+
+### Application Development
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Folium](https://img.shields.io/badge/Folium-77B829?style=for-the-badge&logo=folium&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 🚀 Featured Project
+
+### 🏫 SchoolCompass
+
+> A comprehensive, data-driven school discovery and comparison 
+> platform designed to help parents make informed educational decisions.
+
+**Status:** In active development
+
+SchoolCompass brings together multiple public education datasets 
+into a unified, interactive application.
+
+#### Key features
+
+- Interactive school discovery and geospatial mapping
+- School search and location-based recommendations
+- Ofsted inspection ratings and historical records
+- Academic performance and attainment analysis
+- Attendance and persistent absence statistics
+- School workforce and demographic insights
+- Financial data and benchmarking
+- Parent View survey results
+- Further education and childcare provider information
+
+#### Data coverage
+
+| Dataset | Coverage |
+| :--- | ---: |
+| Operational schools | 25,000+ |
+| Mapped childcare providers | 27,000+ |
+| Historical Ofsted inspections | 134,000+ |
+
+#### Technology
+
+`Python` `SQLite` `Streamlit` `Pandas` `Folium` `ETL`
+
+The project combines data engineering, automated data processing,
+database optimisation, geospatial analysis and interactive 
+application development.
+
+---
+
+## 💼 Professional Focus
+
+| Area | Expertise |
+| :--- | :--- |
+| Data Analytics | Data exploration, statistical analysis and reporting |
+| Data Engineering | ETL pipelines, data integration and transformation |
+| Business Intelligence | Interactive dashboards, KPIs and performance monitoring |
+| Cloud Computing | AWS-based analytical environments |
+| Automation | Automated reporting and workflow optimisation |
+| Data Quality | Validation, reconciliation and anomaly detection |
+| Application Development | Data-driven web, desktop and mobile applications |
+| Geospatial Analytics | Interactive maps and location-based analysis |
+
+---
+
+## 🌱 Currently Exploring
+
+- Advanced data engineering architectures
+- Database performance optimisation
+- Artificial intelligence and large language models
+- AI-powered application development
+- Scalable data-driven applications
+- Advanced geospatial analytics
+
+---
+
+## 📈 GitHub Activity
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=EPasiakos&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=EPasiakos&layout=compact&theme=github_dark&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=EPasiakos&theme=github-dark-blue&hide_border=true)
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-EPasiakos-181717?style=for-the-badge&logo=github)](https://github.com/EPasiakos)
+
+---
+
+<div align="center">
+
+### Turning data into insights. Turning ideas into solutions.
+
+</div>
