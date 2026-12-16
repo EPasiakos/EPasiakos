@@ -7,27 +7,19 @@
 
 ---
 
-
 ## 👨‍💻 About Me
 
-I am a UK-based Data Analyst with a passion for data engineering, 
-business intelligence, automation and software development.
+I am a UK-based Data Analyst specialising in data analytics, 
+business intelligence, automation and data-driven application 
+development, with a strong interest in data engineering.
 
-My work focuses on transforming complex datasets into actionable 
-insights, developing analytical solutions and building applications 
-that solve real-world problems.
+I work across the entire data lifecycle — from extraction, 
+transformation and validation to analytical modelling, 
+visualisation and application development.
 
-I enjoy working across the entire data lifecycle — from data 
-extraction, transformation and validation to visualisation, 
-reporting and application development.
-
-- 📊 Data analytics and business intelligence
-- ⚙️ Data engineering and ETL pipelines
-- ☁️ Cloud-based data platforms
-- 🤖 Process automation
-- 🌍 Geospatial analysis and interactive mapping
-- 💻 Desktop, mobile and web application development
-- 🧠 Exploring artificial intelligence and LLM integration
+My focus is on building reliable, efficient and scalable 
+solutions that transform complex data into meaningful insights 
+and solve real-world problems.
 
 ---
 
@@ -57,7 +49,7 @@ reporting and application development.
 ![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
 ![Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)
 
-### Application Development
+### Application Development & Version Control
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
@@ -71,41 +63,104 @@ reporting and application development.
 
 ### 🏫 SchoolCompass
 
-> A comprehensive, data-driven school discovery and comparison 
-> platform designed to help parents make informed educational decisions.
+![Status](https://img.shields.io/badge/Status-In_Active_Development-0891b2?style=for-the-badge)
+![Project](https://img.shields.io/badge/Project-Independent-6366F1?style=for-the-badge)
 
-**Status:** In active development
+**Education Intelligence & Discovery Platform**
 
-SchoolCompass brings together multiple public education datasets 
-into a unified, interactive application.
+SchoolCompass is an independent, data-driven platform designed 
+to help parents discover, explore and compare educational 
+institutions across England.
 
-#### Key features
-
-- Interactive school discovery and geospatial mapping
-- School search and location-based recommendations
-- Ofsted inspection ratings and historical records
-- Academic performance and attainment analysis
-- Attendance and persistent absence statistics
-- School workforce and demographic insights
-- Financial data and benchmarking
-- Parent View survey results
-- Further education and childcare provider information
-
-#### Data coverage
-
-| Dataset | Coverage |
-| :--- | ---: |
-| Operational schools | 25,000+ |
-| Mapped childcare providers | 27,000+ |
-| Historical Ofsted inspections | 134,000+ |
-
-#### Technology
-
-`Python` `SQLite` `Streamlit` `Pandas` `Folium` `ETL`
-
-The project combines data engineering, automated data processing,
+The project integrates multiple public education datasets into 
+a unified analytical platform, combining data engineering, 
 database optimisation, geospatial analysis and interactive 
 application development.
+
+### 📊 Data Coverage
+
+<div align="center">
+
+![Schools](https://img.shields.io/badge/Operational_Schools-25%2C000%2B-0891b2?style=for-the-badge)
+![Childcare](https://img.shields.io/badge/Childcare_Providers-27%2C000%2B-0891b2?style=for-the-badge)
+![Ofsted](https://img.shields.io/badge/Historical_Inspections-134%2C000%2B-0891b2?style=for-the-badge)
+
+</div>
+
+Coverage figures are based on development-stage data imports.
+
+### ⚙️ System Architecture
+
+<div align="center">
+
+<img src="./schoolcompass-architecture.svg" alt="SchoolCompass high-level system architecture" width="100%"/>
+
+</div>
+
+### 🔍 Key Capabilities
+
+- Interactive school discovery and geospatial mapping
+- Location-based school search and filtering
+- Ofsted ratings and historical inspection analysis
+- Academic performance and attainment analysis
+- Attendance and persistent absence statistics
+- Workforce and demographic insights
+- Financial analysis and benchmarking
+- Parent View survey results
+- Further education and childcare information
+
+### 🧩 Engineering Highlights
+
+| Component | Implementation |
+| :--- | :--- |
+| Data ingestion | Multi-source public dataset integration |
+| ETL | Automated Python processing pipelines |
+| Data quality | Validation, reconciliation and integrity checks |
+| Data integration | Entity matching across independent datasets |
+| Historical analysis | Multi-year dataset processing |
+| Database architecture | Structured SQLite data platform |
+| Performance | Indexing, query optimisation and materialised tables |
+| Geospatial processing | Interactive mapping and location-based analysis |
+| Application | Streamlit and Folium |
+| Version control | Git-based development |
+
+### 🛠️ Technology Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Folium](https://img.shields.io/badge/Folium-77B829?style=flat-square&logo=folium&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+### 📋 Development Roadmap
+
+- [x] Public dataset ingestion
+- [x] Core ETL pipeline development
+- [x] Data validation and integration
+- [x] Database architecture
+- [x] Interactive mapping
+- [x] School profiles and analytical features
+- [x] Further education data integration
+- [x] Initial database performance optimisation
+- [ ] Application refinement
+- [ ] Comprehensive regression testing
+- [ ] User experience improvements
+- [ ] Public release
+
+> SchoolCompass is currently under active development.
+> The source code remains private while the platform is 
+> being developed, tested and refined.
+
+---
+
+## 📂 Other Projects
+
+| Project | Description | Technology |
+| :--- | :--- | :--- |
+| [Flutter Dashboard for Windows](https://github.com/EPasiakos/Flutter-Dashboard-Windows) | Desktop dashboard application | Flutter, Dart |
+| [Radio-Net](https://github.com/EPasiakos/Radio_Net) | Radio station mobile application | Flutter, Dart |
+| [Flutter Google Maps](https://github.com/EPasiakos/flutter_google_maps) | Interactive mapping and geolocation application | Flutter, Google Maps API |
 
 ---
 
@@ -113,7 +168,7 @@ application development.
 
 | Area | Expertise |
 | :--- | :--- |
-| Data Analytics | Data exploration, statistical analysis and reporting |
+| Data Analytics | Data exploration, analytical reporting and insights |
 | Data Engineering | ETL pipelines, data integration and transformation |
 | Business Intelligence | Interactive dashboards, KPIs and performance monitoring |
 | Cloud Computing | AWS-based analytical environments |
@@ -135,23 +190,15 @@ application development.
 
 ---
 
-## 📈 GitHub Activity
+## 🤝 Connect With Me
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=EPasiakos&show_icons=true&theme=github_dark&hide_border=true)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Evangelos_Pasiakos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/evangelos-pasiakos)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=EPasiakos&layout=compact&theme=github_dark&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=EPasiakos&theme=github-dark-blue&hide_border=true)
+[![GitHub](https://img.shields.io/badge/GitHub-EPasiakos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EPasiakos)
 
 </div>
-
----
-
-## 🤝 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-EPasiakos-181717?style=for-the-badge&logo=github)](https://github.com/EPasiakos)
 
 ---
 
